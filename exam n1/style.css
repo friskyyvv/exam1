@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    gap: 50px;
+}
+
+.logo {
+    display: flex;
+   align-items: center;
+   gap: 50px;
+    
+}
+
+.logo img {
+    margin-left: 50px;
+    height: 20px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: gray;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    height: 10px;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav-icons {
+    color: #000000;
+    transition: transform 0.2s;
+}
+
+.sneaker-main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 48px 24px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    margin: 0 auto;
+    width: 100%;
+    gap: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container > img {
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+}
+
+.rasm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 500px;
+    height: 550px;
+    border-radius: 50px;
+}
+
+.picture {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-radius: 20px;
+}
+
+.price2 {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.price2 span {
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.price p {
+    color: grey;
+    text-decoration: line-through;
+    padding-top: 10px;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sub-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.math {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.math span {
+    color: orange;
+}
+
+.main-title {
+    font-size: 40px;
+    font-weight: 900;
+    color: #111827;
+    text-transform: uppercase;
+    line-height: 1;
+    margin: 0;
+}
+
+.description {
+    color: #A0A1A5;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 400px;
+    margin: 0;
+}
+
+.shop-btn {
+    display: flex;
+    gap: 10px;
+    background-color: orange;
+    color: black;
+    padding: 12px 32px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.3s ease;
+}
